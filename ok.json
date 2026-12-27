@@ -1,0 +1,1 @@
+{"client_id":"https://sherlock269.github.io/demo-client-doc/ok.json","client_name":"demo client","redirect_uris":["https://example.com/cb"],"grant_types":["authorization_code"],"response_types":["code"],"token_endpoint_auth_method":"none"}
